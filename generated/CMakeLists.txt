@@ -1,7 +1,7 @@
 include(FetchContent)
 FetchContent_Declare(misolib
     GIT_REPOSITORY https://gitlab.com/minimize-solve/misolib.git
-    GIT_TAG 00651f3ec09449327716fa160d5c51ec1a00e2c4
+    GIT_TAG bdb82047468345b4717abe33f49db2dd3ad2caf2
 )
 FetchContent_MakeAvailable(misolib)
 
